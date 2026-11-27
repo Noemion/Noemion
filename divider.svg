@@ -1,17 +1,13 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 1000 16">
-  <defs>
-    <linearGradient id="crimson">
-      <stop offset="0%" stop-color="#8B0000" stop-opacity="0"/>
-      <stop offset="40%" stop-color="#DC143C"/>
-      <stop offset="60%" stop-color="#DC143C"/>
-      <stop offset="100%" stop-color="#8B0000" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <path d="M0 8 H488 M512 8 H1000"
-        stroke="url(#crimson)"
-        stroke-width="1.5"/>
-  <path d="M500 3 L505 8 L500 13 L495 8 Z"
+     width="1000" height="20"
+     viewBox="0 0 1000 20">
+
+  <path d="M0 10 H480 M520 10 H1000"
+        stroke="#8B0000"
+        stroke-width="2"/>
+
+  <path d="M500 3 L507 10 L500 17 L493 10 Z"
         fill="#DC143C"/>
+
 </svg>
