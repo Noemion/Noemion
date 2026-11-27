@@ -104,37 +104,35 @@ practical learning projects.
 
 ### Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas.
+Sou Matheus Morais Reis, também conhecido como **Noemion**, estudante de Análise e Desenvolvimento de Sistemas do Brasil.
 
-Estou construindo uma base sólida em ciência da computação
-e desenvolvimento de software, explorando a integração
-entre tecnologia, dados, inteligência artificial e automação.
+Estou construindo uma base sólida em ciência da computação e engenharia de software, com interesse especial em desenvolvimento de software, análise de dados, Business Intelligence, inteligência artificial e automação.
 
-Meu objetivo é transformar conhecimento em soluções
-práticas, confiáveis e relevantes.
+Movido pela curiosidade, pelo pensamento lógico e pelo aprendizado contínuo, meu objetivo é transformar conhecimento em soluções práticas, confiáveis e relevantes.
 
 ### Áreas de interesse
 
 - Desenvolvimento e Engenharia de Software
 - Análise de Dados e Business Intelligence
 - Inteligência Artificial e Automação
-- Ciência da Computação e Lógica
+- Ciência da Computação e Lógica Computacional
 - Tecnologia e Código Aberto
 
 ### Tecnologias em estudo
 
 Git, GitHub, Python, SQL, Java, Power BI, Linux e Markdown.
 
+Essas tecnologias fazem parte da minha jornada de aprendizagem contínua.
+
 ### Estatísticas
 
-Os gráficos representam atividades e dados disponíveis
-dos meus repositórios. A distribuição de linguagens
-não representa meu nível de proficiência.
+Os gráficos representam atividades e dados disponíveis dos meus repositórios. A distribuição de linguagens não representa meu nível de proficiência.
 
 ### Projetos
 
-Estou desenvolvendo meus fundamentos e documentando
-projetos práticos de aprendizagem.
+Estou consolidando meus fundamentos e documentando projetos práticos de aprendizagem.
+
+[Explore meus repositórios](https://github.com/Noemion?tab=repositories)
 
 </details>
 
