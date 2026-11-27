@@ -1,0 +1,44 @@
+
+name: Generate NOEMION Contribution Snake
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: noemion-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Generate contribution snake
+        # Platane/snk v3.5.0
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: Noemion
+          github_token: ${{ github.token }}
+          outputs: |
+            dist/noemion-snake.svg?palette=github-dark&color_snake=#E5E5E5&color_dots=#161616,#380008,#790015,#AC0024,#DC143C
+
+      - name: Publish snake to output branch
+        # crazy-max/ghaction-github-pages v5.0.0
+        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+          commit_message: "Update contribution snake"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
