@@ -19,11 +19,11 @@
 
 ## 01 / About me
 
-I'm a Systems Analysis and Development student from Brazil.
+I'm Matheus Morais Reis, also known as **Noemion**, a Systems Analysis and Development student from Brazil.
 
-I'm building a strong foundation in computer science and software development, exploring the intersection of technology, data, artificial intelligence and automation.
+I'm building a strong foundation in computer science and software engineering, with a particular interest in software development, data analytics, business intelligence, artificial intelligence and automation.
 
-My goal is to transform knowledge into practical, reliable and meaningful solutions.
+Driven by curiosity, logical thinking and continuous learning, my goal is to transform knowledge into practical, reliable and meaningful solutions.
 
 ### Areas of interest
 
